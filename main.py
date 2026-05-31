@@ -1,15 +1,6 @@
-def add_numbers(numbers):
-    total = 0
-
-    for number in numbers:
-        total = total + number
-
-    return total
+def add_numbers(first_number, second_number):
+    return first_number + second_number
 
 
-def celsius_to_fahrenheit(celsius):
-    result = 0
-    result = celsius * 9
-    result = result / 5
-    result = result + 32
-    return result
+def celsius_to_fahrenheit(celsius_temperature):
+    return (celsius_temperature * 9 / 5) + 32
